@@ -1,0 +1,110 @@
+
+      
+      body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+
+        }
+        h1 {
+            color: #333;
+            position: relative;
+        }
+        
+        button {
+            backdrop-filter: blur(10px);
+            background: transparent;
+            border: none;
+            width: 40%;
+            padding: 3%;
+            margin: 30px;
+            border-radius: 100px;
+            cursor: pointer;
+            height: 50px;
+            justify-content: center;
+            align-items: center;
+            display: flex;
+        }
+        
+        .coctel:hover{
+            background-image: url(funcionamiento/coctel.jpg);
+            transition: background 0.7s;
+            background-position: center;
+            background-size: cover;
+        }
+            
+        
+        .camarones:hover{
+            background-image: url(funcionamiento/gratinados.jpg);
+            transition: background 0.7s;  
+            background-position: center;
+            background-size: cover;
+        }
+
+        .pescado:hover{
+            background-image: url(funcionamiento/pescado.jpg);
+            transition: background 0.7s;  
+            background-position: center;
+            background-size: cover;
+        }
+
+        .langosta:hover{
+            background-image: url(funcionamiento/langosta.jpg);
+            transition: background 0.7s;  
+            background-position: center;
+            background-size: cover;
+        }
+
+        .pulpo:hover{
+            background-image: url(funcionamiento/pulpo.jpg);
+            transition: background 0.7s;  
+            background-position: center;
+            background-size: cover;
+        }
+
+        .hero {
+            min-height: 100vh;
+            position: relative;
+        }
+        video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .capa{
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.767);
+            opacity: 0.5;
+            mix-blend-mode: overlay;
+        }
+        footer{
+            position:fixed;
+            margin: -5% 0% 0% 0%;
+        }
+
+        a{
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        h1.tropical {
+            font-size: 4em;
+            color: #ff6347; 
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            position: relative;
+        }
+        h2 {
+            font-size: 2em;
+            color: rgb(17, 25, 134); 
+            text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.5);
+            position: relative;
+        }
